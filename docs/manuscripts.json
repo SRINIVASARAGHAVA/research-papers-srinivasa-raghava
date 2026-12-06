@@ -1,6 +1,25 @@
 {
   "manuscripts": [
     {
+      "id": "bailey-pairs-degree-29",
+      "title": "Bailey Pairs, Polynomial Determinants, and a Characterization of Degree 29",
+      "authors": [
+        "K. Srinivasa Raghava"
+      ],
+      "status": "Author manuscript",
+      "pages": 22,
+      "added_on": "2026-12-06",
+      "summary": "Constructs a three-integer family of Bailey pairs from differences of theta series and determines the Smith normal forms of the associated finite polynomial matrices. Their truncation ranks count possible part sizes in simultaneous bar-core partitions. For degrees A ≡ 29 (mod 30), two Hecke relations on Rogers–Ramanujan products characterize degree 29 and the relative coefficient 1.",
+      "topics": [
+        "Modular forms & q-series",
+        "Partitions & combinatorics"
+      ],
+      "pdf_filename": "bailey-pairs-degree-29.pdf",
+      "pdf_bytes": 613397,
+      "pdf_sha256": "41e3f68ca9cc1b959daba4b5a5bcee017ff30b093ebfa941a53272683d3f0961",
+      "citation_key": "raghavaBaileyPairsDegree29"
+    },
+    {
       "id": "rank-two-witten-zeta-zeros",
       "title": "Double zeros of Witten zeta functions in rank two",
       "authors": [
