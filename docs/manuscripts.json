@@ -1,6 +1,25 @@
 {
   "manuscripts": [
     {
+      "id": "rank-two-witten-zeta-zeros",
+      "title": "Double zeros of Witten zeta functions in rank two",
+      "authors": [
+        "K. Srinivasa Raghava"
+      ],
+      "status": "Author manuscript",
+      "pages": 12,
+      "added_on": "2026-12-06",
+      "summary": "Proves that the Witten zeta functions of Spin(5) and G₂ have double zeros at every negative even integer, with positive second derivatives. The paper gives an asymptotic formula for these derivatives and represents their normalized values as moments of a positive measure. For SO(5), the second derivatives at the same zeros are negative.",
+      "topics": [
+        "Number theory",
+        "Special functions"
+      ],
+      "pdf_filename": "rank-two-witten-zeta-zeros.pdf",
+      "pdf_bytes": 400102,
+      "pdf_sha256": "fe65101727d5db00031bdd53cc4a61295edcf04fd3d1d7dfba31b13fa11279b3",
+      "citation_key": "raghavaRankTwoWittenZetaZeros"
+    },
+    {
       "id": "ramanujan-guinand",
       "title": "The Ramanujan–Guinand Series Beyond Reciprocity: Scale Identities, Angular Hecke Values and Elliptic Evaluations",
       "authors": [
