@@ -1,6 +1,26 @@
 {
   "manuscripts": [
     {
+      "id": "ramanujan-guinand",
+      "title": "The Ramanujan–Guinand Series Beyond Reciprocity: Scale Identities, Angular Hecke Values and Elliptic Evaluations",
+      "authors": [
+        "K. Srinivasa Raghava"
+      ],
+      "status": "Author manuscript",
+      "pages": 27,
+      "added_on": "2026-12-06",
+      "summary": "Derives a scale identity linking a weighted mean square of the Riemann zeta function to angular Hecke L-values of the Gaussian integers. The first r even moments determine the first r angular values. At every positive rational aspect ratio, the zeta integral is a rational multiple of π plus the logarithm of a positive algebraic number.",
+      "topics": [
+        "Number theory",
+        "Modular forms & q-series",
+        "Special functions"
+      ],
+      "pdf_filename": "ramanujan-guinand-series-beyond-reciprocity.pdf",
+      "pdf_bytes": 691286,
+      "pdf_sha256": "4d535a02fff46a3ee6d9f0dc9dea03f4631ecca0644c2c6d2be266a64e5631b7",
+      "citation_key": "raghavaRamanujanGuinand"
+    },
+    {
       "id": "mixed-gamma-differences",
       "title": "Ratios of Mixed Finite Differences of a Gamma Quotient",
       "authors": [
