@@ -7,16 +7,16 @@
         "K. Srinivasa Raghava"
       ],
       "status": "Author manuscript",
-      "pages": 12,
+      "pages": 26,
       "added_on": "2026-12-06",
-      "summary": "Proves that the Witten zeta functions of Spin(5) and G₂ have double zeros at every negative even integer, with positive second derivatives. The paper gives an asymptotic formula for these derivatives and represents their normalized values as moments of a positive measure. For SO(5), the second derivatives at the same zeros are negative.",
+      "summary": "Proves that the Witten zeta function of every compact connected semisimple Lie group of rank two has a double zero at every negative even integer and determines the sign of its second derivative for each of the nine isomorphism classes. For SU(3), PSU(3), Spin(5) and G₂, the paper gives finite formulas, moment representations and asymptotics for the second derivatives.",
       "topics": [
         "Number theory",
         "Special functions"
       ],
       "pdf_filename": "rank-two-witten-zeta-zeros.pdf",
-      "pdf_bytes": 400102,
-      "pdf_sha256": "fe65101727d5db00031bdd53cc4a61295edcf04fd3d1d7dfba31b13fa11279b3",
+      "pdf_bytes": 515515,
+      "pdf_sha256": "dbbd55a37dabeb734f2a5a2f14bb4d475fc595a0a2645c21a4e23f848ef37952",
       "citation_key": "raghavaRankTwoWittenZetaZeros"
     },
     {
