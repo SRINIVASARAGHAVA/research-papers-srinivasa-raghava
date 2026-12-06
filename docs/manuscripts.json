@@ -1,6 +1,24 @@
 {
   "manuscripts": [
     {
+      "id": "mixed-gamma-differences",
+      "title": "Ratios of Mixed Finite Differences of a Gamma Quotient",
+      "authors": [
+        "K. Srinivasa Raghava"
+      ],
+      "status": "Author manuscript",
+      "pages": 7,
+      "added_on": "2026-12-06",
+      "summary": "Classifies how ratios of mixed finite differences of a gamma quotient vary under dilation. For a positive base parameter, the ratio decreases strictly when 2α + c ≥ 1 and has a unique nondegenerate minimum when 2α + c < 1. In the latter case, increasing a step moves the minimum to a smaller dilation, while taking an additional difference moves it to a larger one.",
+      "topics": [
+        "Special functions"
+      ],
+      "pdf_filename": "ratios-of-mixed-finite-differences-of-a-gamma-quotient.pdf",
+      "pdf_bytes": 434811,
+      "pdf_sha256": "672dd74522cb9b4a7711edbb9bd24f6adfe7bf2cde2f18c0226c210664480f50",
+      "citation_key": "raghavaMixedGammaDifferences"
+    },
+    {
       "id": "fuss-catalan-degree-shifts",
       "title": "Fuss–Catalan degree shifts, modular equations, and powers of π",
       "authors": [
