@@ -1,6 +1,25 @@
 {
   "manuscripts": [
     {
+      "id": "dihedral-congruences-ramanujan-delta",
+      "title": "Dihedral congruences and prime coefficient distributions for powers of Ramanujan’s Δ",
+      "authors": [
+        "K. Srinivasa Raghava"
+      ],
+      "status": "Author manuscript",
+      "pages": 27,
+      "added_on": "2026-12-07",
+      "summary": "Determines the distribution of the prime coefficients of Δ⁷ after division by 167, modulo every power of 167, for primes represented by x² + 167y². It gives explicit congruences modulo 47³ and 71³ for the corresponding coefficients of Δ² and Δ³, and determines the joint distribution of three weight-36 eigenform traces modulo powers of 71.",
+      "topics": [
+        "Modular forms & q-series",
+        "Number theory"
+      ],
+      "pdf_filename": "dihedral-congruences-ramanujan-delta.pdf",
+      "pdf_bytes": 850310,
+      "pdf_sha256": "66455fa4eac2895f7b9a2e9c67528395c050f4a7224ae704a42abc706e02ec5b",
+      "citation_key": "raghavaDihedralCongruencesRamanujanDelta"
+    },
+    {
       "id": "bailey-pairs-degree-29",
       "title": "Bailey Pairs, Polynomial Determinants, and a Characterization of Degree 29",
       "authors": [
