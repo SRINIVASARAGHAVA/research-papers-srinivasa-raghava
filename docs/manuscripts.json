@@ -1,6 +1,25 @@
 {
   "manuscripts": [
     {
+      "id": "chord-products-and-tangent-projections",
+      "title": "Chord products, tangent projections, and approximations to π²",
+      "authors": [
+        "K. Srinivasa Raghava"
+      ],
+      "status": "Author manuscript",
+      "pages": 16,
+      "added_on": "2026-12-09",
+      "summary": "Uses integrals of products of consecutive chords to compute exact errors in circular-arc approximations. For an odd number of chords on a semicircle, it gives the leading error and its sign for roots approaching odd-square multiples of π². For tangent projections governed by a cubic relation, it proves sharp approximation orders of 19 for uniform straightedge-and-compass constructions and 21 for the full class.",
+      "topics": [
+        "Geometry",
+        "Approximation theory"
+      ],
+      "pdf_filename": "chord-products-and-tangent-projections.pdf",
+      "pdf_bytes": 461715,
+      "pdf_sha256": "d840294c7654bb0857d41f147f8ccff9c495bd5cd7afb4bd6bae6b912fbece3c",
+      "citation_key": "raghavaChordProductsTangentProjections"
+    },
+    {
       "id": "dihedral-congruences-ramanujan-delta",
       "title": "Dihedral congruences and prime coefficient distributions for powers of Ramanujan’s Δ",
       "authors": [
