@@ -4,11 +4,12 @@
 
 Studies residues of four-point open and closed string amplitudes along varying momentum-transfer curves, including recovery of transfer data and bounds on massive-level remainders. It also develops rational bounds for pi using interpolation and differentiated Gauss sums, with asymptotic remainder estimates.
 
-[Read PDF](../../docs/pdfs/string-amplitude-residues-along-kinematic-curves.pdf) · Author manuscript
+[Hexagon preprint (v2)](https://hexagonmath.org/2612.02696v2) · [Archived manuscript PDF](../../docs/pdfs/string-amplitude-residues-along-kinematic-curves.pdf)
 
 ## Manuscript record
 
-- Status: Author manuscript
+- Preprint record: [hexagon:2612.02696v2](https://hexagonmath.org/2612.02696v2)
+- Archived copy: Author manuscript
 - Added to collection: 24 Nov 2026
 - Length: 28 pages
 - Research topics: Mathematical physics, Special functions
