@@ -51,7 +51,7 @@ Interview by Abdulhafeez Abdulsalam for InvariantMath, shared on the ICTP Global
 | 7 | [Fuss–Catalan degree shifts, modular equations, and powers of π](papers/fuss-catalan-degree-shifts/) | Author manuscript | Added: 6 Dec 2026 | [PDF](docs/pdfs/fuss-catalan-degree-shifts-modular-equations-and-powers-of-pi.pdf) |
 | 8 | [Fifteen Units and Weber Values at Discriminant −23](papers/fifteen-units-weber-values/) | Author manuscript | Added: 6 Dec 2026 | [PDF](docs/pdfs/fifteen-units-and-weber-values-at-discriminant-minus-23.pdf) |
 | 9 | [Theta Differences, Class Group Characters, and the Rogers–Ramanujan Functions at Degree 29](papers/theta-differences-degree-29/) | Author manuscript | Added: 25 Nov 2026 | [PDF](docs/pdfs/theta-differences-class-group-characters-and-the-rogers-ramanujan-functions-at-degree-29.pdf) |
-| 10 | [String Amplitude Residues Along Kinematic Curves](papers/string-amplitude-residues/) | Author manuscript | Added: 24 Nov 2026 | [PDF](docs/pdfs/string-amplitude-residues-along-kinematic-curves.pdf) |
+| 10 | [String Amplitude Residues Along Kinematic Curves](papers/string-amplitude-residues/) | [Hexagon preprint (v2)](https://hexagonmath.org/2612.02696v2) | Added: 24 Nov 2026 | [Archived PDF](docs/pdfs/string-amplitude-residues-along-kinematic-curves.pdf) |
 | 11 | [Taylor coefficients and duality for finite multiple T-values](papers/2611.23315/) | [2611.23315v1](https://arxiv.org/abs/2611.23315v1) | Version: 14 Nov 2026 UTC | [PDF](docs/pdfs/2611.23315v1.pdf) |
 | 12 | [Coefficient arithmetic and Mellin moments of the Rogers-Ramanujan continued fraction](papers/2610.10578/) | [2610.10578v4](https://arxiv.org/abs/2610.10578v4) | Version: 13 Nov 2026 UTC | [PDF](docs/pdfs/2610.10578v4.pdf) |
 | 13 | [Dedekind Eta Powers and Interlacing in Lambert Series Quotients](papers/2609.22346/) | [2609.22346v2](https://arxiv.org/abs/2609.22346v2) | Version: 20 Nov 2026 UTC | [PDF](docs/pdfs/2609.22346v2.pdf) |
@@ -122,7 +122,7 @@ Expresses a family of Rogers–Ramanujan series as differences of binary theta s
 
 Studies residues of four-point open and closed string amplitudes along varying momentum-transfer curves, including recovery of transfer data and bounds on massive-level remainders. It also develops rational bounds for pi using interpolation and differentiated Gauss sums, with asymptotic remainder estimates.
 
-[Read PDF](docs/pdfs/string-amplitude-residues-along-kinematic-curves.pdf) · Author manuscript · [Details & citation](papers/string-amplitude-residues/)
+[Hexagon preprint (v2)](https://hexagonmath.org/2612.02696v2) · [Archived manuscript PDF](docs/pdfs/string-amplitude-residues-along-kinematic-curves.pdf) · [Details & citation](papers/string-amplitude-residues/)
 
 ### 11. Taylor coefficients and duality for finite multiple T-values
 
