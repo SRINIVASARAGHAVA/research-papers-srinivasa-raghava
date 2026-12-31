@@ -176,6 +176,9 @@
     },
     {
       "id": "string-amplitude-residues",
+      "preprint_label": "Hexagon preprint (v2)",
+      "preprint_id": "hexagon:2612.02696v2",
+      "preprint_url": "https://hexagonmath.org/2612.02696v2",
       "title": "String Amplitude Residues Along Kinematic Curves",
       "authors": [
         "K. Srinivasa Raghava"

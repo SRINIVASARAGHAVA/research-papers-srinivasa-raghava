@@ -63,7 +63,12 @@ def pdf_url(p, context="root"):
         return prefix + filename
     return p["version_pdf_url"]
 
+def preprint_link(p):
+    return f"[{p['preprint_label']}]({p['preprint_url']})"
+
 def paper_links(p, directory=False):
+    if "preprint_url" in p:
+        return f"{preprint_link(p)} · [Archived manuscript PDF]({pdf_url(p, 'paper' if directory else 'root')})"
     if "arxiv_id" not in p:
         return f"[Read PDF]({pdf_url(p, 'paper' if directory else 'root')}) · Author manuscript"
     return f"[Read PDF ({p['latest_version_id']})]({pdf_url(p, 'paper' if directory else 'root')}) · [arXiv record & version history]({p['abstract_url']})"
@@ -120,7 +125,7 @@ write("docs/index.html", f'''<!doctype html>
   <header class="site-header"><a class="wordmark" href="./" aria-label="Research collection home">KSR<span>Mathematics</span></a><nav aria-label="Main navigation"><a href="#rational-partitions-package">Package</a><a href="#papers">Papers</a><a href="#feature">Interview</a><a href="#about">About</a><a href="{REPO}">GitHub <span aria-hidden="true">↗</span></a></nav></header>
   <main>
     <section class="hero" aria-labelledby="page-title">
-      <div class="hero-copy"><p class="eyebrow">A mathematics research collection</p><h1 id="page-title">{NAME}</h1><p class="hero-subtitle">Research papers</p><p class="intro">{escape(BIO)}</p><div class="hero-links"><a class="button" href="#papers">Browse the collection <span aria-hidden="true">↓</span></a><a href="citations.bib" download>Download all citations</a></div><p class="social-links"><span>Connect</span><a href="{FACEBOOK}">Facebook</a><a href="{X_PROFILE}">X (Twitter)</a></p></div>
+      <div class="hero-copy"><p class="eyebrow">A mathematics research collection</p><h1 id="page-title">{NAME}</h1><p class="hero-subtitle">Research papers</p><p class="intro">{escape(BIO)}</p><div class="hero-links"><a class="button" href="#papers">Browse the collection <span aria-hidden="true">↓</span></a><a href="citations.bib" download>Download all citations</a></div><p class="social-links"><span>Connect</span><a href="{FACEBOOK}">Facebook</a><a href="{X_PROFILE}">X (Twitter)</a><a href="support/">Support my work</a></p></div>
       <figure class="hero-portrait"><img src="k-srinivasa-raghava.png" alt="Portrait of {NAME}" width="1122" height="1402" fetchpriority="high"><figcaption><span>{NAME}</span><span>{len(COLLECTION)} research papers</span></figcaption></figure>
     </section>
     <section class="feature" id="rational-partitions-package" aria-labelledby="package-title">
@@ -161,7 +166,11 @@ for n, p in enumerate(COLLECTION, 1):
     ident = p["arxiv_id"] if is_arxiv else p["id"]
     record = f"[{p['latest_version_id']}]({p['version_url']})" if is_arxiv else "Author manuscript"
     listed_date = f"Version: {date(p['latest_version_at'])} UTC" if is_arxiv else f"Added: {date(p['added_on'])}"
-    table_rows.append(f"| {n} | [{p['title']}](papers/{ident}/) | {record} | {listed_date} | [PDF]({pdf_url(p)}) |")
+    pdf_label = "PDF"
+    if "preprint_url" in p:
+        record = preprint_link(p)
+        pdf_label = "Archived PDF"
+    table_rows.append(f"| {n} | [{p['title']}](papers/{ident}/) | {record} | {listed_date} | [{pdf_label}]({pdf_url(p)}) |")
     summary_sections.append(f"### {n}. {p['title']}\n\n{p['summary']}\n\n{paper_links(p)} · [Details & citation](papers/{ident}/)")
 table = "\n".join(table_rows)
 summaries = "\n\n".join(summary_sections)
@@ -279,6 +288,10 @@ Paper copyrights and licenses remain those stated in the paper and its [arXiv li
 ''')
 
 for p in MANUSCRIPTS:
+    manuscript_record = "- Status: Author manuscript"
+    if "preprint_url" in p:
+        manuscript_record = (f"- Preprint record: [{p['preprint_id']}]({p['preprint_url']})\n"
+                             "- Archived copy: Author manuscript")
     write(f"papers/{p['id']}/README.md", f'''# {p['title']}
 
 **{', '.join(p['authors'])}**
@@ -289,7 +302,7 @@ for p in MANUSCRIPTS:
 
 ## Manuscript record
 
-- Status: Author manuscript
+{manuscript_record}
 - Added to collection: {date(p['added_on'])}
 - Length: {p['pages']} pages
 - Research topics: {', '.join(p['topics'])}
